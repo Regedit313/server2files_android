@@ -21,12 +21,12 @@ for file in \
     "$APP_DIR/server2files_setup.sh" \
     "$APP_DIR/server2files_termuxshortcut.sh" \
     "$APP_DIR/startmegaserver.sh" \
-    "$APP_DIR/httpserver_android/httpserver.sh" \
-    "$APP_DIR/httpserver_android/httpserver_setup.sh" \
-    "$APP_DIR/portmanager_android/portmanager.sh" \
-    "$APP_DIR/portmanager_android/portmanager_setup.sh" \
-    "$APP_DIR/ftpserver_android/ftpserver.sh" \
-    "$APP_DIR/ftpserver_android/ftpserver_setup.sh"; do
+    "$APP_DIR/httpserver/httpserver.sh" \
+    "$APP_DIR/httpserver/httpserver_setup.sh" \
+    "$APP_DIR/portmanager/portmanager.sh" \
+    "$APP_DIR/portmanager/portmanager_setup.sh" \
+    "$APP_DIR/ftpserver/ftpserver.sh" \
+    "$APP_DIR/ftpserver/ftpserver_setup.sh"; do
 
     if [ ! -f "$file" ]; then
         echo "- Missing: ${file#"$APP_DIR"/}"
@@ -44,12 +44,12 @@ for file in \
     "$APP_DIR/server2files_setup.sh" \
     "$APP_DIR/server2files_termuxshortcut.sh" \
     "$APP_DIR/startmegaserver.sh" \
-    "$APP_DIR/httpserver_android/httpserver.sh" \
-    "$APP_DIR/httpserver_android/httpserver_setup.sh" \
-    "$APP_DIR/portmanager_android/portmanager.sh" \
-    "$APP_DIR/portmanager_android/portmanager_setup.sh" \
-    "$APP_DIR/ftpserver_android/ftpserver.sh" \
-    "$APP_DIR/ftpserver_android/ftpserver_setup.sh"; do
+    "$APP_DIR/httpserver/httpserver.sh" \
+    "$APP_DIR/httpserver/httpserver_setup.sh" \
+    "$APP_DIR/portmanager/portmanager.sh" \
+    "$APP_DIR/portmanager/portmanager_setup.sh" \
+    "$APP_DIR/ftpserver/ftpserver.sh" \
+    "$APP_DIR/ftpserver/ftpserver_setup.sh"; do
 
     if [ -f "$file" ]; then
         chmod +x "$file" 2>/dev/null || true

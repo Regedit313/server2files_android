@@ -34,7 +34,7 @@ initial_check() {
     clear
 
     echo
-    echo "portmanager_android"
+    echo "portmanager"
     echo
     echo "Checking installation..."
 
@@ -319,7 +319,7 @@ first_configuration() {
     clear
 
     echo
-    echo "portmanager_android"
+    echo "portmanager"
     echo
     echo "Initial configuration"
     echo "Enter the settings one by one."
@@ -357,7 +357,7 @@ first_configuration() {
     clear
 
     echo
-    echo "portmanager_android"
+    echo "portmanager"
     echo
     echo "Review configuration:"
     echo
@@ -387,7 +387,7 @@ first_run_menu() {
         clear
 
         echo
-        echo "portmanager_android"
+        echo "portmanager"
         echo
 
         if [ -f "$CONFIG_FILE" ]; then
@@ -434,7 +434,7 @@ open_port() {
     clear
 
     echo
-    echo "portmanager_android"
+    echo "portmanager"
     echo
 
     show_summary
@@ -463,7 +463,7 @@ close_port() {
     clear
 
     echo
-    echo "portmanager_android"
+    echo "portmanager"
     echo
 
     show_summary
@@ -491,7 +491,7 @@ show_port_status() {
     clear
 
     echo
-    echo "portmanager_android"
+    echo "portmanager"
     echo
     echo "UPnP port status"
     echo
@@ -517,7 +517,7 @@ configure_menu() {
         clear
 
         echo
-        echo "portmanager_android"
+        echo "portmanager"
         echo
         echo "========================================"
         echo "Configure"
@@ -610,7 +610,7 @@ while true; do
     clear
 
     echo
-    echo "portmanager_android"
+    echo "portmanager"
     echo
 
     show_summary

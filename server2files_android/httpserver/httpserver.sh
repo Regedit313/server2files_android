@@ -55,7 +55,7 @@ initial_check() {
     clear
 
     echo
-    echo "httpserver_android"
+    echo "httpserver"
     echo
     echo "Checking installation..."
 
@@ -87,7 +87,7 @@ start_server() {
     clear
 
     echo
-    echo "httpserver_android"
+    echo "httpserver"
     echo
 
     if ! check_installation; then
@@ -198,7 +198,7 @@ start_public_server() {
     clear
 
     echo
-    echo "httpserver_android"
+    echo "httpserver"
     echo
     echo "========================================"
     echo "Start HTTP server - Public access"
@@ -245,7 +245,7 @@ export_config() {
     clear
 
     echo
-    echo "httpserver_android"
+    echo "httpserver"
     echo
     echo "========================================"
     echo "Export config + accounts"
@@ -330,7 +330,7 @@ import_config() {
     clear
 
     echo
-    echo "httpserver_android"
+    echo "httpserver"
     echo
     echo "========================================"
     echo "Import config + accounts"
@@ -465,7 +465,7 @@ backup_restore_menu() {
         clear
 
         echo
-        echo "httpserver_android"
+        echo "httpserver"
         echo
         echo "========================================"
         echo "Backup / Restore configuration"
@@ -514,7 +514,7 @@ while true; do
     clear
 
     echo
-    echo "httpserver_android"
+    echo "httpserver"
     echo
     echo
     echo "1) Start HTTP server (Saved settings)"

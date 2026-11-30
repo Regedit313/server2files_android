@@ -9,7 +9,7 @@ APP_DIR="$(pwd -P)"
 DATA_DIR="$HOME/storage/shared/server2files_data"
 
 echo
-echo "portmanager_android Setup / Update"
+echo "portmanager Setup / Update"
 echo
 
 echo "Updating Termux..."

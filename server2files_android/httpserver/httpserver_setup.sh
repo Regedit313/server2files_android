@@ -12,7 +12,7 @@ HFS_PUBLIC_CWD="$HOME/.hfs_httpserver_public"
 DATA_DIR="$HOME/storage/shared/server2files_data"
 
 echo
-echo "httpserver_android Setup / Update"
+echo "httpserver Setup / Update"
 echo
 
 echo "Updating Termux..."

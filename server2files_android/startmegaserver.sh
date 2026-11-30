@@ -147,7 +147,7 @@ start_megaserver() {
     echo "Starting HTTP server (Saved settings)..."
 
     (
-        cd "$APP_DIR/httpserver_android" || exit 1
+        cd "$APP_DIR/httpserver" || exit 1
 
         exec hfs --cwd "$HFS_CWD" --port 8000 --listen_interface 0.0.0.0 --open_browser_at_start false
 
@@ -161,7 +161,7 @@ start_megaserver() {
     echo "Starting local FTP server..."
 
     (
-        cd "$APP_DIR/ftpserver_android" || exit 1
+        cd "$APP_DIR/ftpserver" || exit 1
 
         exec python -m pyftpdlib -p 2121 -w -d "$FTP_DIR"
 

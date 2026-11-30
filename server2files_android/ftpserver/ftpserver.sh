@@ -50,7 +50,7 @@ initial_check() {
     clear
 
     echo
-    echo "ftpserver_android"
+    echo "ftpserver"
     echo
     echo "Checking installation..."
 
@@ -79,7 +79,7 @@ start_server() {
     clear
 
     echo
-    echo "ftpserver_android"
+    echo "ftpserver"
     echo
 
     if ! check_installation; then
@@ -117,7 +117,7 @@ stop_server() {
     clear
 
     echo
-    echo "ftpserver_android"
+    echo "ftpserver"
     echo
     echo "========================================"
     echo "Stop FTP server"
@@ -165,7 +165,7 @@ while true; do
     clear
 
     echo
-    echo "ftpserver_android"
+    echo "ftpserver"
     echo
     echo
     echo "1) Start FTP server"

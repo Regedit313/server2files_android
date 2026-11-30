@@ -9,7 +9,7 @@ APP_DIR="$(pwd -P)"
 FTP_DIR="/storage/emulated/0/FTPshare"
 
 echo
-echo "ftpserver_android Setup / Update"
+echo "ftpserver Setup / Update"
 echo
 
 echo "Updating Termux..."

@@ -72,15 +72,15 @@ while true; do
     case "$choice" in
 
         1)
-            run_app "$APP_DIR/httpserver_android/httpserver.sh"
+            run_app "$APP_DIR/httpserver/httpserver.sh"
             ;;
 
         2)
-            run_app "$APP_DIR/portmanager_android/portmanager.sh"
+            run_app "$APP_DIR/portmanager/portmanager.sh"
             ;;
 
         3)
-            run_app "$APP_DIR/ftpserver_android/ftpserver.sh"
+            run_app "$APP_DIR/ftpserver/ftpserver.sh"
             ;;
 
         4)
